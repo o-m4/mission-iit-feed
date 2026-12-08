@@ -1,0 +1,28 @@
+{
+  "_version": "2026.2",
+  "science": {
+    "formulas": [],
+    "mcqs": [],
+    "descriptive": []
+  },
+  "math": {
+    "formulas": [],
+    "mcqs": [],
+    "descriptive": []
+  },
+  "english": {
+    "formulas": [],
+    "mcqs": [],
+    "descriptive": []
+  },
+  "hindi": {
+    "formulas": [],
+    "mcqs": [],
+    "descriptive": []
+  },
+  "sst": {
+    "formulas": [],
+    "mcqs": [],
+    "descriptive": []
+  }
+}
