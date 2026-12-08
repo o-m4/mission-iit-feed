@@ -6,23 +6,395 @@
     "descriptive": []
   },
   "math": {
-    "formulas": [],
-    "mcqs": [],
-    "descriptive": []
+    "formulas": [
+      {
+        "id": "math-f1",
+        "category": "Algebra & A.P.",
+        "frequency": "Every Year (OMR + 4M)",
+        "title": "1. Real Numbers, Polynomials, Quadratics & A.P.",
+        "formula": "â€¢ Euclid / LCM-HCF: HCF(a, b) Ã— LCM(a, b) = a Ã— b\nâ€¢ Quadratic Polynomial axÂ² + bx + c: Sum (Î±+Î²) = -b/a  |  Product (Î±Î²) = c/a\nâ€¢ Discriminant D = bÂ² - 4ac:\n  D > 0 (Real & Distinct) | D = 0 (Real & Equal) | D < 0 (No Real Roots)\nâ€¢ Arithmetic Progression (A.P.):\n  n-th term: aâ‚™ = a + (n - 1)d   |   n-th term from end: l - (n - 1)d\n  Sum of n terms: Sâ‚™ = (n/2)[2a + (n - 1)d] = (n/2)(a + l)",
+        "note": "Always set Discriminant D = bÂ² - 4ac = 0 whenever a question mentions equal roots."
+      },
+      {
+        "id": "math-f2",
+        "category": "Coordinate & Trigonometry",
+        "frequency": "2M, 4M & 6M Guaranteed",
+        "title": "2. Coordinate Geometry & Trigonometry Identities",
+        "formula": "â€¢ Distance: âˆš[(xâ‚‚ - xâ‚)Â² + (yâ‚‚ - yâ‚)Â²]   |   From Origin: âˆš(xÂ² + yÂ²)\nâ€¢ Section Formula (mâ‚ : mâ‚‚): x = (mâ‚xâ‚‚ + mâ‚‚xâ‚)/(mâ‚ + mâ‚‚), y = (mâ‚yâ‚‚ + mâ‚‚yâ‚)/(mâ‚ + mâ‚‚)\nâ€¢ Midpoint: ((xâ‚ + xâ‚‚)/2, (yâ‚ + yâ‚‚)/2)\nâ€¢ Trig Identities:\n  sinÂ²Î¸ + cosÂ²Î¸ = 1   |   1 + tanÂ²Î¸ = secÂ²Î¸   |   1 + cotÂ²Î¸ = cosecÂ²Î¸\nâ€¢ Standard Values:\n  tan 30Â° = 1/âˆš3  |  tan 45Â° = 1  |  tan 60Â° = âˆš3",
+        "note": "In Heights & Distances, angle of elevation = angle of depression (alternate interior angles)."
+      },
+      {
+        "id": "math-f3",
+        "category": "Mensuration & Statistics",
+        "frequency": "6-Mark Long Questions (2024â€“2026)",
+        "title": "3. Circles, 3D Solids & Grouped Statistics",
+        "formula": "â€¢ Sector Area = (Î¸ / 360Â°) Ã— Ï€rÂ²   |   Arc Length = (Î¸ / 360Â°) Ã— 2Ï€r\nâ€¢ Minor Segment Area = (Î¸/360Â°)Ï€rÂ² - Â½rÂ² sin Î¸\nâ€¢ Cylinder: CSA = 2Ï€rh, TSA = 2Ï€r(r + h), Vol = Ï€rÂ²h\nâ€¢ Cone: CSA = Ï€rl, TSA = Ï€r(r + l), Vol = (1/3)Ï€rÂ²h   (l = âˆš(rÂ² + hÂ²))\nâ€¢ Sphere: SA = 4Ï€rÂ², Vol = (4/3)Ï€rÂ³   |   Hemisphere: CSA = 2Ï€rÂ², TSA = 3Ï€rÂ², Vol = (2/3)Ï€rÂ³\nâ€¢ Grouped Median = l + [(N/2 - cf) / f] Ã— h\nâ€¢ Grouped Mode = l + [(fâ‚ - fâ‚€) / (2fâ‚ - fâ‚€ - fâ‚‚)] Ã— h\nâ€¢ Empirical Relation: Mode = 3 Median - 2 Mean",
+        "note": "When a hemisphere is scooped out of a cylinder, Total Surface Area ADDS up: TSA = CSA(cylinder) + CSA(hemisphere) + Base Area."
+      }
+    ],
+    "mcqs": [
+      {
+        "id": "math-m1",
+        "year": "2025, 2026",
+        "question": "If HCF(96, 404) = 4, then LCM(96, 404) will be:",
+        "options": ["1616", "2424", "3636", "9696"],
+        "answer": 3,
+        "explanation": "LCM = (96 Ã— 404) / 4 = 96 Ã— 101 = 9696."
+      },
+      {
+        "id": "math-m2",
+        "year": "2024, 2026",
+        "question": "The sum of zeroes of the polynomial 3xÂ² + 5x + 2 is:",
+        "options": ["-5/2", "-5/3", "-5", "6"],
+        "answer": 1,
+        "explanation": "Sum of zeroes = -b/a = -5/3."
+      },
+      {
+        "id": "math-m3",
+        "year": "2024, 2025",
+        "question": "If the equations 2x + ay = 1 and 3x - 5y = 7 have NO solution, then a =",
+        "options": ["-3/10", "3/10", "-10/3", "10/3"],
+        "answer": 2,
+        "explanation": "For no solution: 2/3 = a/(-5) â‡’ a = -10/3."
+      },
+      {
+        "id": "math-m4",
+        "year": "2025",
+        "question": "If the roots of 3xÂ² - 12x + m = 0 are equal, then the value of m is:",
+        "options": ["4", "6", "12", "14"],
+        "answer": 2,
+        "explanation": "D = bÂ² - 4ac = 0 â‡’ (-12)Â² - 4(3)(m) = 0 â‡’ 144 = 12m â‡’ m = 12."
+      },
+      {
+        "id": "math-m5",
+        "year": "2024",
+        "question": "The 10th term from the end of the A.P. 4, 9, 14, ..., 254 is:",
+        "options": ["208", "204", "209", "214"],
+        "answer": 2,
+        "explanation": "l - (n - 1)d = 254 - (10 - 1)(5) = 254 - 45 = 209."
+      },
+      {
+        "id": "math-m6",
+        "year": "2024, 2025",
+        "question": "The distance between the points (2, 3) and (4, 1) is:",
+        "options": ["2", "3", "2âˆš2", "2âˆš3"],
+        "answer": 2,
+        "explanation": "âˆš[(4-2)Â² + (1-3)Â²] = âˆš(4 + 4) = âˆš8 = 2âˆš2."
+      },
+      {
+        "id": "math-m7",
+        "year": "2025, 2026",
+        "question": "The value of (1 + tanÂ² A) / (1 + cotÂ² A) is:",
+        "options": ["secÂ² A", "-1", "cotÂ² A", "tanÂ² A"],
+        "answer": 3,
+        "explanation": "secÂ² A / cosecÂ² A = sinÂ² A / cosÂ² A = tanÂ² A."
+      },
+      {
+        "id": "math-m8",
+        "year": "2024, 2025",
+        "question": "From a point Q, length of tangent to a circle is 24 cm and distance from centre is 25 cm. Radius is:",
+        "options": ["7 cm", "12 cm", "15 cm", "24.5 cm"],
+        "answer": 0,
+        "explanation": "r = âˆš(25Â² - 24Â²) = âˆš(625 - 576) = âˆš49 = 7 cm."
+      },
+      {
+        "id": "math-m9",
+        "year": "2024, 2025, 2026",
+        "question": "If Mean = 27 and Median = 29, then Mode will be:",
+        "options": ["28", "31", "33", "35"],
+        "answer": 2,
+        "explanation": "Mode = 3(Median) - 2(Mean) = 3(29) - 2(27) = 87 - 54 = 33."
+      },
+      {
+        "id": "math-m10",
+        "year": "2024",
+        "question": "The probability of getting 53 Mondays in a leap year is:",
+        "options": ["6/7", "5/7", "2/7", "1/7"],
+        "answer": 2,
+        "explanation": "A leap year has 366 days = 52 weeks + 2 extra days. Out of 7 pairs, 2 contain Monday â‡’ 2/7."
+      }
+    ],
+    "descriptive": [
+      {
+        "id": "math-d1",
+        "category": "Real Numbers (2M Proof)",
+        "marks": 2,
+        "years": "2024, 2025, 2026 (100% Guaranteed)",
+        "question": "Prove that âˆš2 (or 3âˆš2 / 6âˆš3) is an irrational number.",
+        "solution": "Step 1: Assume on the contrary that âˆš2 is rational. Then âˆš2 = a/b, where a and b are co-prime integers (HCF = 1) and b â‰  0.\nStep 2: Squaring both sides: 2 = aÂ²/bÂ² â‡’ aÂ² = 2bÂ². Since 2 divides aÂ², 2 also divides a. Let a = 2c.\nStep 3: Substituting a = 2c: 4cÂ² = 2bÂ² â‡’ bÂ² = 2cÂ². Thus, 2 divides bÂ², so 2 also divides b.\nStep 4: Therefore, 2 is a common factor of both a and b, contradicting that a and b are co-prime. Hence âˆš2 is irrational."
+      },
+      {
+        "id": "math-d2",
+        "category": "Statistics (4M Guaranteed)",
+        "marks": 4,
+        "years": "2025 (822 BV)",
+        "question": "If the median of the following distribution is 28.5 and total frequency n = 60, find x and y:\nClass: 0-10 (5), 10-20 (x), 20-30 (20), 30-40 (15), 40-50 (y), 50-60 (5)",
+        "solution": "Step 1: Total frequency: 45 + x + y = 60 â‡’ x + y = 15 --- (Eq. 1)\nStep 2: Median Class = 20-30 (since Median = 28.5). Here l = 20, N/2 = 30, cf = 5 + x, f = 20, h = 10.\nStep 3: 28.5 = 20 + [(30 - 5 - x)/20] Ã— 10 â‡’ 8.5 = (25 - x)/2 â‡’ 17 = 25 - x â‡’ x = 8.\nStep 4: Put x = 8 in Eq. 1: 8 + y = 15 â‡’ y = 7. Answer: x = 8, y = 7."
+      },
+      {
+        "id": "math-d3",
+        "category": "Circles & Triangles (4M)",
+        "marks": 4,
+        "years": "2024, 2025, 2026",
+        "question": "Prove that the lengths of tangents drawn from an external point to a circle are equal.",
+        "solution": "Given: Circle with centre O, external point P, tangents PA and PB.\nProof: In right triangles Î”OAP and Î”OBP:\nâ€¢ OA = OB (Radii of same circle)\nâ€¢ OP = OP (Common hypotenuse)\nâ€¢ âˆ OAP = âˆ OBP = 90Â° (Tangent âŠ¥ radius)\nBy RHS congruence, Î”OAP â‰… Î”OBP â‡’ PA = PB (by CPCT). Proved."
+      },
+      {
+        "id": "math-d4",
+        "category": "Heights & Distances (6M)",
+        "marks": 6,
+        "years": "2025, 2026 (Repeated)",
+        "question": "Two poles of equal height stand opposite each other on either side of a 60 m wide road. From a point between them, angles of elevation of the tops are 30Â° and 60Â°. Find the height of the poles and distances from the point.",
+        "solution": "Let height = h and distances be x and (60 - x).\n1. tan 60Â° = h / x â‡’ h = xâˆš3\n2. tan 30Â° = h / (60 - x) â‡’ hâˆš3 = 60 - x\n3. Substitute h = xâˆš3: 3x = 60 - x â‡’ 4x = 60 â‡’ x = 15 m.\nDistances: 15 m and 45 m. Height h = 15âˆš3 m (â‰ˆ 25.98 m)."
+      },
+      {
+        "id": "math-d5",
+        "category": "Mensuration (6M)",
+        "marks": 6,
+        "years": "2024, 2025, 2026",
+        "question": "A chord of a circle of radius 14 cm subtends an angle of 60Â° at the centre. Find the area of the corresponding minor and major segments. (Ï€ = 22/7, âˆš3 = 1.73)",
+        "solution": "1. Minor Sector Area = (60/360) Ã— (22/7) Ã— 14 Ã— 14 = 308/3 = 102.67 cmÂ².\n2. Equilateral Î”OAB Area = (âˆš3/4) Ã— 14Â² = 1.73 Ã— 49 = 84.77 cmÂ².\n3. Minor Segment = 102.67 - 84.77 = 17.90 cmÂ².\n4. Major Segment = Ï€rÂ² - 17.90 = 616 - 17.90 = 598.10 cmÂ²."
+      }
+    ]
   },
   "english": {
-    "formulas": [],
-    "mcqs": [],
-    "descriptive": []
+    "formulas": [
+      {
+        "id": "eng-f1",
+        "category": "Grammar (6 Marks)",
+        "frequency": "Every Year (Q.4 a, b, c)",
+        "title": "Direct-Indirect, Active-Passive & Punctuation Rules",
+        "formula": "1. Direct â†’ Indirect Speech:\n   â€¢ Yes/No Question: 'said to' â†’ 'asked' + if/whether + Assertive order.\n     Ex: He said to me, \"Have you worked hard?\" â†’ He asked me if I had worked hard.\n   â€¢ Wh-Question: 'said to' â†’ 'asked' + Wh-word + Subject + Verb.\n2. Active â†’ Passive Voice:\n   â€¢ \"I know him well.\" â†’ \"He is well known to me.\" (Use 'to', NOT 'by'!)\n   â€¢ \"Don't make a noise.\" â†’ \"Let a noise not be made.\"\n3. Punctuation: Capitalize sentence start, Proper Nouns (Delhi, Allahabad, Mala), pronoun 'I', and add inverted commas (\"...\").",
+        "note": "In Indirect Speech, never end with a question mark (?)â€”always use a full stop (.)."
+      },
+      {
+        "id": "eng-f2",
+        "category": "Poetry (3 + 3 = 6 Marks)",
+        "frequency": "100% Repeated Central Ideas",
+        "title": "Guaranteed 3-Mark Central Ideas + 4-Line Poem",
+        "formula": "â€¢ 4-Line Poem (Free 3 Marks):\n  \"The way a crow\n   Shook down on me\n   The dust of snow\n   From a hemlock tree.\" â€” Robert Frost\n\nâ€¢ Central Idea â€” FIRE AND ICE (Robert Frost):\n  The poet equates 'Fire' with human desire/greed and 'Ice' with hatred/indifference. Both intense desire and cold hatred are equally destructive and capable of ending the world.\n\nâ€¢ Central Idea â€” A TIGER IN THE ZOO (Leslie Norris):\n  The poem contrasts a tiger's natural life in the jungle with its helpless captivity inside a concrete cell, conveying that freedom is essential for all living beings.",
+        "note": "Ensure the 4 poem lines you write are NOT already printed in Section A of your paper."
+      }
+    ],
+    "mcqs": [
+      {
+        "id": "eng-m1",
+        "year": "2025, 2026",
+        "question": "The Principal will have left the college before the teachers _______.",
+        "options": ["reach", "have reached", "will be reaching", "will have reached"],
+        "answer": 0,
+        "explanation": "Future Perfect + before + Simple Present ('reach')."
+      },
+      {
+        "id": "eng-m2",
+        "year": "2024",
+        "question": "He prevented me _______ going to the city.",
+        "options": ["of", "for", "from", "on"],
+        "answer": 2,
+        "explanation": "Fixed preposition: 'prevent + object + from + V-ing'."
+      },
+      {
+        "id": "eng-m3",
+        "year": "2025",
+        "question": "Shashank is known _______ me.",
+        "options": ["by", "from", "about", "to"],
+        "answer": 3,
+        "explanation": "'Known' takes the preposition 'to' in passive structure."
+      },
+      {
+        "id": "eng-m4",
+        "year": "2026",
+        "question": "Fruits were distributed _______ those five girls.",
+        "options": ["in", "into", "between", "among"],
+        "answer": 3,
+        "explanation": "'Among' is used for more than two people."
+      },
+      {
+        "id": "eng-m5",
+        "year": "2024, 2025, 2026",
+        "question": "Which of the following words is misspelt?",
+        "options": ["Committee", "Knowledge", "Decieve", "Tomorrow"],
+        "answer": 2,
+        "explanation": "Correct spelling is 'Deceive'."
+      },
+      {
+        "id": "eng-m6",
+        "year": "2024, 2025",
+        "question": "What did Lencho call the post office employees?",
+        "options": ["Bunch of crooks", "Helpful friends", "Honest men", "Greedy officers"],
+        "answer": 0,
+        "explanation": "Lencho suspected they stole 30 pesos and called them 'a bunch of crooks'."
+      },
+      {
+        "id": "eng-m7",
+        "year": "2024, 2025, 2026",
+        "question": "According to Nelson Mandela, what is the greatest wealth of a nation?",
+        "options": ["Minerals", "Gems", "Diamonds", "Its people"],
+        "answer": 3,
+        "explanation": "Mandela states that its people are finer and truer than the purest diamonds."
+      },
+      {
+        "id": "eng-m8",
+        "year": "2024, 2026",
+        "question": "What was Bholiâ€™s real name?",
+        "options": ["Geeta", "Sita", "Priya", "Sulekha"],
+        "answer": 3,
+        "explanation": "Her real name was Sulekha."
+      }
+    ],
+    "descriptive": [
+      {
+        "id": "eng-d1",
+        "category": "Translation (4 Marks)",
+        "marks": 4,
+        "years": "2025, 2026",
+        "question": "Translate into English:\n\"à¤•à¤² à¤®à¥ˆà¤‚ à¤¬à¤¾à¤œà¤¾à¤° à¤œà¤¾ à¤°à¤¹à¤¾ à¤¥à¤¾à¥¤ à¤°à¤¾à¤¸à¥à¤¤à¥‡ à¤®à¥‡à¤‚ à¤®à¥à¤à¥‡ à¤à¤• à¤¬à¥‚à¤¢à¤¼à¥€ à¤”à¤°à¤¤ à¤®à¤¿à¤²à¥€à¥¤ à¤µà¤¹ à¤§à¥€à¤°à¥‡-à¤§à¥€à¤°à¥‡ à¤šà¤² à¤°à¤¹à¥€ à¤¥à¥€à¥¤ à¤‰à¤¸à¥‡ à¤¦à¥‡à¤–à¤•à¤° à¤®à¥à¤à¥‡ à¤¦à¤¯à¤¾ à¤† à¤—à¤¯à¥€ à¤”à¤° à¤®à¥ˆà¤‚à¤¨à¥‡ à¤‰à¤¸à¤•à¥€ à¤¸à¤¹à¤¾à¤¯à¤¤à¤¾ à¤•à¥€à¥¤\"",
+        "solution": "Yesterday, I was going to the market. On the way, I met an old woman. She was walking slowly. Seeing her, I felt pity and I helped her."
+      },
+      {
+        "id": "eng-d2",
+        "category": "First Flight Prose (4M)",
+        "marks": 4,
+        "years": "2024, 2025, 2026",
+        "question": "Why did Lencho write a letter to God, and how did the postmaster help him?",
+        "solution": "Lencho's entire corn crop was destroyed by a hailstorm. Having unshakeable faith in God, he wrote a letter asking for 100 pesos to sow his field again and feed his family. Moved by his faith, the postmaster collected money from employees and his own salary, sending 70 pesos signed 'God'."
+      },
+      {
+        "id": "eng-d3",
+        "category": "Footprints Without Feet (4M)",
+        "marks": 4,
+        "years": "2024, 2025, 2026",
+        "question": "Why did Bholi refuse to marry Bishamber Nath, and why did Hari Singh return to Anil?",
+        "solution": "1. Bholi: When greedy Bishamber demanded 5,000 rupees dowry after seeing Bholi's pockmarks, education gave her the courage to reject a mean, greedy coward.\n2. Hari Singh: He realized Anil's trust and education would make him a respected man worth far more than 600 stolen rupees."
+      }
+    ]
   },
   "hindi": {
-    "formulas": [],
-    "mcqs": [],
-    "descriptive": []
+    "formulas": [
+      {
+        "id": "hin-f1",
+        "category": "à¤œà¥€à¤µà¤¨-à¤ªà¤°à¤¿à¤šà¤¯ (5 + 5 = 10 à¤…à¤‚à¤•)",
+        "frequency": "à¤¹à¤° à¤µà¤°à¥à¤· à¤…à¤¨à¤¿à¤µà¤¾à¤°à¥à¤¯",
+        "title": "à¤ªà¥à¤°à¤®à¥à¤– à¤²à¥‡à¤–à¤• à¤à¤µà¤‚ à¤•à¤µà¤¿ à¤œà¥€à¤µà¤¨-à¤ªà¤°à¤¿à¤šà¤¯ à¤µ à¤°à¤šà¤¨à¤¾à¤à¤",
+        "formula": "â€¢ à¤—à¤¦à¥à¤¯ à¤²à¥‡à¤–à¤•:\n  1. à¤†à¤šà¤¾à¤°à¥à¤¯ à¤°à¤¾à¤®à¤šà¤¨à¥à¤¦à¥à¤° à¤¶à¥à¤•à¥à¤² (1884â€“1941) â€” à¤šà¤¿à¤¨à¥à¤¤à¤¾à¤®à¤£à¤¿, à¤°à¤¸ à¤®à¥€à¤®à¤¾à¤‚à¤¸à¤¾, à¤¹à¤¿à¤¨à¥à¤¦à¥€ à¤¸à¤¾à¤¹à¤¿à¤¤à¥à¤¯ à¤•à¤¾ à¤‡à¤¤à¤¿à¤¹à¤¾à¤¸à¥¤\n  2. à¤¡à¥‰. à¤°à¤¾à¤œà¥‡à¤¨à¥à¤¦à¥à¤° à¤ªà¥à¤°à¤¸à¤¾à¤¦ (1884â€“1963) â€” à¤­à¤¾à¤°à¤¤à¥€à¤¯ à¤¸à¤‚à¤¸à¥à¤•à¥ƒà¤¤à¤¿, à¤®à¥‡à¤°à¥€ à¤†à¤¤à¥à¤®à¤•à¤¥à¤¾à¥¤\n  3. à¤°à¤¾à¤®à¤§à¤¾à¤°à¥€ à¤¸à¤¿à¤‚à¤¹ 'à¤¦à¤¿à¤¨à¤•à¤°' (1908â€“1974) â€” à¤‰à¤°à¥à¤µà¤¶à¥€, à¤°à¤¶à¥à¤®à¤¿à¤°à¤¥à¥€, à¤¸à¤‚à¤¸à¥à¤•à¥ƒà¤¤à¤¿ à¤•à¥‡ à¤šà¤¾à¤° à¤…à¤§à¥à¤¯à¤¾à¤¯à¥¤\nâ€¢ à¤ªà¤¦à¥à¤¯ à¤•à¤µà¤¿:\n  1. à¤¸à¥‚à¤°à¤¦à¤¾à¤¸ (1478â€“1583) â€” à¤¸à¥‚à¤°à¤¸à¤¾à¤—à¤°, à¤¸à¥‚à¤°à¤¸à¤¾à¤°à¤¾à¤µà¤²à¥€, à¤¸à¤¾à¤¹à¤¿à¤¤à¥à¤¯-à¤²à¤¹à¤°à¥€à¥¤\n  2. à¤—à¥‹à¤¸à¥à¤µà¤¾à¤®à¥€ à¤¤à¥à¤²à¤¸à¥€à¤¦à¤¾à¤¸ (1532â€“1623) â€” à¤°à¤¾à¤®à¤šà¤°à¤¿à¤¤à¤®à¤¾à¤¨à¤¸, à¤µà¤¿à¤¨à¤¯à¤ªà¤¤à¥à¤°à¤¿à¤•à¤¾, à¤•à¤µà¤¿à¤¤à¤¾à¤µà¤²à¥€à¥¤\n  3. à¤®à¤¹à¤¾à¤¦à¥‡à¤µà¥€ à¤µà¤°à¥à¤®à¤¾ (1907â€“1987) â€” à¤¯à¤¾à¤®à¤¾, à¤¨à¥€à¤°à¤œà¤¾, à¤¦à¥€à¤ªà¤¶à¤¿à¤–à¤¾à¥¤",
+        "note": "à¤œà¤¨à¥à¤®-à¤¸à¥à¤¥à¤¾à¤¨, à¤®à¤¾à¤¤à¤¾-à¤ªà¤¿à¤¤à¤¾ à¤•à¤¾ à¤¨à¤¾à¤® à¤µ à¤ªà¥à¤°à¤®à¥à¤– à¤°à¤šà¤¨à¤¾à¤à¤ à¤¬à¥‰à¤•à¥à¤¸ à¤®à¥‡à¤‚ à¤²à¤¿à¤–à¥‡à¤‚à¥¤"
+      },
+      {
+        "id": "hin-f2",
+        "category": "à¤¸à¤‚à¤¸à¥à¤•à¥ƒà¤¤ à¤–à¤£à¥à¤¡ à¤µ à¤®à¥à¤•à¥à¤¤à¤¿à¤¦à¥‚à¤¤ (4 + 3 = 7 à¤…à¤‚à¤•)",
+        "frequency": "100% à¤¨à¤¿à¤¶à¥à¤šà¤¿à¤¤ à¤…à¤‚à¤•",
+        "title": "à¤•à¤£à¥à¤ à¤¸à¥à¤¥ à¤¶à¥à¤²à¥‹à¤•, à¤¸à¤‚à¤¸à¥à¤•à¥ƒà¤¤ à¤ªà¥à¤°à¤¶à¥à¤¨à¥‹à¤¤à¥à¤¤à¤° à¤à¤µà¤‚ à¤®à¥à¤•à¥à¤¤à¤¿à¤¦à¥‚à¤¤ à¤–à¤£à¥à¤¡à¤•à¤¾à¤µà¥à¤¯",
+        "formula": "â€¢ à¤¶à¥à¤²à¥‹à¤• (2 à¤…à¤‚à¤•): \"à¤¸à¤°à¥à¤µà¥‡ à¤­à¤µà¤¨à¥à¤¤à¥ à¤¸à¥à¤–à¤¿à¤¨à¤ƒ à¤¸à¤°à¥à¤µà¥‡ à¤¸à¤¨à¥à¤¤à¥ à¤¨à¤¿à¤°à¤¾à¤®à¤¯à¤¾à¤ƒà¥¤ à¤¸à¤°à¥à¤µà¥‡ à¤­à¤¦à¥à¤°à¤¾à¤£à¤¿ à¤ªà¤¶à¥à¤¯à¤¨à¥à¤¤à¥ à¤®à¤¾ à¤•à¤¶à¥à¤šà¤¿à¤¦à¥ à¤¦à¥à¤ƒà¤–à¤­à¤¾à¤—à¥ à¤­à¤µà¥‡à¤¤à¥à¥¥\"\nâ€¢ à¤ªà¥à¤°à¤®à¥à¤– à¤ªà¥à¤°à¤¶à¥à¤¨à¥‹à¤¤à¥à¤¤à¤° (2 à¤…à¤‚à¤•):\n  1. à¤µà¤¾à¤°à¤¾à¤£à¤¸à¥€ à¤•à¤¸à¥à¤¯à¤¾à¤ƒ à¤¨à¤¦à¥à¤¯à¤¾à¤ƒ à¤•à¥‚à¤²à¥‡ à¤¸à¥à¤¥à¤¿à¤¤à¤¾ à¤…à¤¸à¥à¤¤à¤¿? â†’ à¤—à¤™à¥à¤—à¤¾à¤¯à¤¾à¤ƒ à¤•à¥‚à¤²à¥‡à¥¤\n  2. à¤ªà¥à¤°à¥à¤°à¤¾à¤œà¤ƒ à¤•à¥‡à¤¨ à¤¸à¤¹ à¤¯à¥à¤¦à¥à¤§à¤®à¥ à¤…à¤•à¤°à¥‹à¤¤à¥? â†’ à¤…à¤²à¤•à¥à¤·à¥‡à¤¨à¥à¤¦à¥à¤°à¥‡à¤£ à¤¸à¤¹à¥¤\n  3. à¤µà¥€à¤°à¤ƒ à¤•à¥‡à¤¨ à¤ªà¥‚à¤œà¥à¤¯à¤¤à¥‡? â†’ à¤µà¥€à¤°à¤ƒ à¤µà¥€à¤°à¥‡à¤£ à¤ªà¥‚à¤œà¥à¤¯à¤¤à¥‡à¥¤\nâ€¢ à¤®à¥à¤•à¥à¤¤à¤¿à¤¦à¥‚à¤¤ à¤–à¤£à¥à¤¡à¤•à¤¾à¤µà¥à¤¯ (à¤—à¥Œà¤¤à¤®à¤¬à¥à¤¦à¥à¤§ à¤¨à¤—à¤° à¤¹à¥‡à¤¤à¥ â€” 3 à¤…à¤‚à¤•): à¤®à¤¹à¤¾à¤¤à¥à¤®à¤¾ à¤—à¤¾à¤à¤§à¥€ à¤•à¥‡ à¤šà¤°à¤¿à¤¤à¥à¤° à¤•à¥€ à¤ªà¥à¤°à¤®à¥à¤– à¤µà¤¿à¤¶à¥‡à¤·à¤¤à¤¾à¤à¤ (à¤…à¤²à¥Œà¤•à¤¿à¤• à¤ªà¥à¤°à¥à¤·, à¤¸à¤¤à¥à¤¯-à¤…à¤¹à¤¿à¤‚à¤¸à¤¾ à¤•à¥‡ à¤ªà¥à¤œà¤¾à¤°à¥€, à¤¦à¥‡à¤¶à¤ªà¥à¤°à¥‡à¤®à¥€, à¤¹à¤°à¤¿à¤œà¤¨à¥‹à¤¦à¥à¤§à¤¾à¤°à¤•)à¥¤",
+        "note": "à¤—à¥Œà¤¤à¤®à¤¬à¥à¤¦à¥à¤§ à¤¨à¤—à¤° à¤œà¤¨à¤ªà¤¦ à¤•à¥‡ à¤²à¤¿à¤ à¤•à¥‡à¤µà¤² 'à¤®à¥à¤•à¥à¤¤à¤¿à¤¦à¥‚à¤¤' à¤–à¤£à¥à¤¡à¤•à¤¾à¤µà¥à¤¯ à¤¹à¥€ à¤²à¤¿à¤–à¤¨à¤¾ à¤¹à¥ˆà¥¤"
+      }
+    ],
+    "mcqs": [
+      {
+        "id": "hin-m1",
+        "year": "2024, 2025",
+        "question": "'à¤—à¥à¤¨à¤¾à¤¹à¥‹à¤‚ à¤•à¤¾ à¤¦à¥‡à¤µà¤¤à¤¾' à¤‰à¤ªà¤¨à¥à¤¯à¤¾à¤¸ à¤•à¥‡ à¤²à¥‡à¤–à¤• à¤¹à¥ˆà¤‚:",
+        "options": ["à¤§à¤°à¥à¤®à¤µà¥€à¤° à¤­à¤¾à¤°à¤¤à¥€", "à¤…à¤œà¥à¤žà¥‡à¤¯", "à¤œà¤¯à¤¶à¤‚à¤•à¤° à¤ªà¥à¤°à¤¸à¤¾à¤¦", "à¤ªà¥à¤°à¥‡à¤®à¤šà¤¨à¥à¤¦"],
+        "answer": 0,
+        "explanation": "'à¤—à¥à¤¨à¤¾à¤¹à¥‹à¤‚ à¤•à¤¾ à¤¦à¥‡à¤µà¤¤à¤¾' à¤§à¤°à¥à¤®à¤µà¥€à¤° à¤­à¤¾à¤°à¤¤à¥€ à¤•à¤¾ à¤‰à¤ªà¤¨à¥à¤¯à¤¾à¤¸ à¤¹à¥ˆà¥¤"
+      },
+      {
+        "id": "hin-m2",
+        "year": "2024, 2025, 2026",
+        "question": "'à¤•à¤°à¥à¤£ à¤°à¤¸' à¤•à¤¾ à¤¸à¥à¤¥à¤¾à¤¯à¥€ à¤­à¤¾à¤µ à¤¹à¥ˆ:",
+        "options": ["à¤°à¤¤à¤¿", "à¤‰à¤¤à¥à¤¸à¤¾à¤¹", "à¤¶à¥‹à¤•", "à¤¹à¤¾à¤¸"],
+        "answer": 2,
+        "explanation": "à¤•à¤°à¥à¤£ à¤°à¤¸ à¤•à¤¾ à¤¸à¥à¤¥à¤¾à¤¯à¥€ à¤­à¤¾à¤µ 'à¤¶à¥‹à¤•' à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆà¥¤"
+      },
+      {
+        "id": "hin-m3",
+        "year": "2024, 2026",
+        "question": "'à¤¸à¥‹à¤°à¤ à¤¾' à¤›à¤¨à¥à¤¦ à¤•à¥‡ à¤¦à¥‚à¤¸à¤°à¥‡ à¤”à¤° à¤šà¥Œà¤¥à¥‡ à¤šà¤°à¤£ à¤®à¥‡à¤‚ à¤•à¤¿à¤¤à¤¨à¥€ à¤®à¤¾à¤¤à¥à¤°à¤¾à¤à¤ à¤¹à¥‹à¤¤à¥€ à¤¹à¥ˆà¤‚?",
+        "options": ["11", "13", "16", "24"],
+        "answer": 1,
+        "explanation": "à¤¸à¥‹à¤°à¤ à¤¾ à¤•à¥‡ à¤ªà¤¹à¤²à¥‡ à¤µ à¤¤à¥€à¤¸à¤°à¥‡ à¤šà¤°à¤£ à¤®à¥‡à¤‚ 11 à¤¤à¤¥à¤¾ à¤¦à¥‚à¤¸à¤°à¥‡ à¤µ à¤šà¥Œà¤¥à¥‡ à¤®à¥‡à¤‚ 13 à¤®à¤¾à¤¤à¥à¤°à¤¾à¤à¤ à¤¹à¥‹à¤¤à¥€ à¤¹à¥ˆà¤‚à¥¤"
+      },
+      {
+        "id": "hin-m4",
+        "year": "2024, 2025, 2026",
+        "question": "'à¤ªà¤‚à¤šà¤¤à¤¨à¥à¤¤à¥à¤°' à¤¤à¤¥à¤¾ 'à¤¤à¥à¤°à¤¿à¤­à¥à¤µà¤¨' à¤®à¥‡à¤‚ à¤•à¥Œà¤¨-à¤¸à¤¾ à¤¸à¤®à¤¾à¤¸ à¤¹à¥ˆ?",
+        "options": ["à¤¦à¥à¤µà¤¨à¥à¤¦à¥à¤µ à¤¸à¤®à¤¾à¤¸", "à¤¦à¥à¤µà¤¿à¤—à¥ à¤¸à¤®à¤¾à¤¸", "à¤•à¤°à¥à¤®à¤§à¤¾à¤°à¤¯ à¤¸à¤®à¤¾à¤¸", "à¤¬à¤¹à¥à¤µà¥à¤°à¥€à¤¹à¤¿ à¤¸à¤®à¤¾à¤¸"],
+        "answer": 1,
+        "explanation": "à¤ªà¥à¤°à¤¥à¤® à¤ªà¤¦ à¤¸à¤‚à¤–à¥à¤¯à¤¾à¤µà¤¾à¤šà¥€ à¤¹à¥‹à¤¨à¥‡ à¤•à¥‡ à¤•à¤¾à¤°à¤£ à¤¦à¥à¤µà¤¿à¤—à¥ à¤¸à¤®à¤¾à¤¸ à¤¹à¥ˆà¥¤"
+      }
+    ],
+    "descriptive": [
+      {
+        "id": "hin-d1",
+        "category": "à¤—à¤¦à¥à¤¯à¤¾à¤‚à¤¶ à¤µà¥à¤¯à¤¾à¤–à¥à¤¯à¤¾ (6 à¤…à¤‚à¤•)",
+        "marks": 6,
+        "years": "2024, 2025, 2026",
+        "question": "\"à¤•à¥à¤¸à¤‚à¤— à¤•à¤¾ à¤œà¥à¤µà¤° à¤¸à¤¬à¤¸à¥‡ à¤­à¤¯à¤¾à¤¨à¤• à¤¹à¥‹à¤¤à¤¾ à¤¹à¥ˆà¥¤ à¤¯à¤¹ à¤•à¥‡à¤µà¤² à¤¨à¥€à¤¤à¤¿ à¤”à¤° à¤¸à¤¦à¥à¤µà¥ƒà¤¤à¥à¤¤à¤¿ à¤•à¤¾ à¤¹à¥€ à¤¨à¤¾à¤¶ à¤¨à¤¹à¥€à¤‚ à¤•à¤°à¤¤à¤¾, à¤¬à¤²à¥à¤•à¤¿ à¤¬à¥à¤¦à¥à¤§à¤¿ à¤•à¤¾ à¤­à¥€ à¤•à¥à¤·à¤¯ à¤•à¤°à¤¤à¤¾ à¤¹à¥ˆ...\" â€” à¤¸à¤¨à¥à¤¦à¤°à¥à¤­ à¤µ à¤µà¥à¤¯à¤¾à¤–à¥à¤¯à¤¾ à¤²à¤¿à¤–à¤¿à¤à¥¤",
+        "solution": "à¤¸à¤¨à¥à¤¦à¤°à¥à¤­: à¤ªà¥à¤°à¤¸à¥à¤¤à¥à¤¤ à¤—à¤¦à¥à¤¯à¤¾à¤‚à¤¶ 'à¤®à¤¿à¤¤à¥à¤°à¤¤à¤¾' à¤ªà¤¾à¤  à¤¸à¥‡ à¤²à¤¿à¤¯à¤¾ à¤—à¤¯à¤¾ à¤¹à¥ˆ, à¤œà¤¿à¤¸à¤•à¥‡ à¤²à¥‡à¤–à¤• à¤†à¤šà¤¾à¤°à¥à¤¯ à¤°à¤¾à¤®à¤šà¤¨à¥à¤¦à¥à¤° à¤¶à¥à¤•à¥à¤² à¤¹à¥ˆà¤‚à¥¤\nà¤µà¥à¤¯à¤¾à¤–à¥à¤¯à¤¾: à¤¬à¥à¤°à¥€ à¤¸à¤‚à¤—à¤¤à¤¿ à¤­à¤¯à¤¾à¤¨à¤• à¤¬à¥à¤–à¤¾à¤° à¤•à¥‡ à¤¸à¤®à¤¾à¤¨ à¤˜à¤¾à¤¤à¤• à¤¹à¥ˆ à¤œà¥‹ à¤®à¤¨à¥à¤·à¥à¤¯ à¤•à¥‡ à¤¨à¥ˆà¤¤à¤¿à¤• à¤†à¤šà¤°à¤£ à¤”à¤° à¤…à¤šà¥à¤›à¥‡ à¤µà¤¿à¤šà¤¾à¤°à¥‹à¤‚ à¤•à¥‡ à¤¸à¤¾à¤¥-à¤¸à¤¾à¤¥ à¤‰à¤¸à¤•à¥€ à¤¬à¥à¤¦à¥à¤§à¤¿ à¤•à¥‹ à¤­à¥€ à¤¨à¤·à¥à¤Ÿ à¤•à¤° à¤¦à¥‡à¤¤à¥€ à¤¹à¥ˆà¥¤"
+      }
+    ]
   },
   "sst": {
-    "formulas": [],
-    "mcqs": [],
-    "descriptive": []
+    "formulas": [
+      {
+        "id": "sst-f1",
+        "category": "Map Work (5 + 5 = 10 Marks)",
+        "frequency": "100% Guaranteed 10 Marks",
+        "title": "India Map Work Cheat-Sheet (History + Geography)",
+        "formula": "â€¢ HISTORY (5 Marks):\n  1. INC Sept 1920: Calcutta | Dec 1920: Nagpur | 1927: Madras | 1929: Lahore\n  2. Indigo Satyagraha: Champaran (Bihar) | Peasant 1917: Kheda (Gujarat) | Mill Workers 1918: Ahmedabad\n  3. Jallianwala Bagh (13 April 1919): Amritsar (Punjab)\n  4. Dandi March (1930): Sabarmati to Dandi (Gujarat) | Chauri-Chaura (1922): Gorakhpur (UP)\nâ€¢ GEOGRAPHY (5 Marks):\n  1. Dams: Bhakra Nangal (Satluj, HP/Punjab), Hirakud (Mahanadi, Odisha), Sardar Sarovar (Narmada, Gujarat), Tehri (Uttarakhand)\n  2. Crops: Tea (Assam), Coffee (Karnataka), Rubber (Kerala), Wheat (Punjab/UP), Rice (West Bengal), Cotton (Gujarat).",
+        "note": "Map work yields 10/10 marks in 5 minutes when marked inside exact state boundaries."
+      }
+    ],
+    "mcqs": [
+      {
+        "id": "sst-m1",
+        "year": "2024, 2025, 2026",
+        "question": "In which year did the Jallianwala Bagh incident take place?",
+        "options": ["13 April 1919", "13 April 1920", "5 February 1922", "12 March 1930"],
+        "answer": 0,
+        "explanation": "General Dyer opened fire at Jallianwala Bagh, Amritsar on 13 April 1919."
+      },
+      {
+        "id": "sst-m2",
+        "year": "2024, 2025",
+        "question": "Who led the unification of Germany using the policy of 'Blood and Iron'?",
+        "options": ["Giuseppe Mazzini", "Otto von Bismarck", "Count Cavour", "Garibaldi"],
+        "answer": 1,
+        "explanation": "Otto von Bismarck unified Germany in 1871."
+      },
+      {
+        "id": "sst-m3",
+        "year": "2025, 2026",
+        "question": "Black soil (Regur soil) is best suited for the cultivation of:",
+        "options": ["Tea", "Cotton", "Wheat", "Jute"],
+        "answer": 1,
+        "explanation": "Black soil in the Deccan plateau is ideal for cotton."
+      },
+      {
+        "id": "sst-m4",
+        "year": "2025, 2026",
+        "question": "Which sector contributes the largest share to Indiaâ€™s GDP?",
+        "options": ["Primary Sector", "Secondary Sector", "Tertiary (Service) Sector", "Agricultural Sector"],
+        "answer": 2,
+        "explanation": "The Tertiary (Service) sector is the largest contributor to India's GDP."
+      }
+    ],
+    "descriptive": [
+      {
+        "id": "sst-d1",
+        "category": "History (6 Marks)",
+        "marks": 6,
+        "years": "2024, 2025, 2026",
+        "question": "Explain the causes of the Non-Cooperation Movement (1920â€“1922). Why was it withdrawn?",
+        "solution": "Causes: Rowlatt Act (1919), Jallianwala Bagh Massacre (13 April 1919), and Khilafat movement.\nWithdrawal: After a violent mob burnt a police station at Chauri-Chaura (Gorakhpur, UP) in February 1922 killing 22 policemen, Gandhiji called off the movement."
+      },
+      {
+        "id": "sst-d2",
+        "category": "Civics (4 Marks)",
+        "marks": 4,
+        "years": "2024, 2025, 2026",
+        "question": "Distinguish between Horizontal and Vertical power sharing in a democracy.",
+        "solution": "â€¢ Horizontal Power Sharing: Power shared among Legislature, Executive, and Judiciary at the same level (checks and balances).\nâ€¢ Vertical Power Sharing: Power shared among Union (Central), State, and Local (Panchayat/Municipality) governments."
+      }
+    ]
   }
 }
